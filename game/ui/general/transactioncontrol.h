@@ -168,6 +168,7 @@ class TransactionControl : public Control
 	void setIndexRight(int index);
 	void updateValues();
 	const decltype(linked) &getLinked() const;
+	static void unloadSharedResources();
 
 	// Transferring/Buying/selling agent equipment and ammo
 	// Transferring agents

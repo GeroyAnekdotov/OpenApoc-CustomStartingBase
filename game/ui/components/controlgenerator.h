@@ -78,6 +78,8 @@ class ControlGenerator
 	static const UString LEFT_LIST_NAME;
 	static const UString RIGHT_LIST_NAME;
 
+	static void unload();
+
 	// Icon of vehicle
 	static sp<Control> createVehicleIcon(GameState &state, sp<Vehicle> vehicle);
 

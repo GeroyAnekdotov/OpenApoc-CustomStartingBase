@@ -71,6 +71,22 @@ void TransactionControl::initResources()
 	resourcesInitialised = true;
 }
 
+void TransactionControl::unloadSharedResources()
+{
+	bgLeft.reset();
+	bgRight.reset();
+	purchaseBoxIcon.reset();
+	purchaseXComIcon.reset();
+	purchaseArrow.reset();
+	alienContainedDetain.reset();
+	alienContainedKill.reset();
+	scrollLeft.reset();
+	scrollRight.reset();
+	transactionShade.reset();
+	labelFont.reset();
+	resourcesInitialised = false;
+}
+
 void TransactionControl::setScrollbarValues()
 {
 	auto leftStock = 0;
